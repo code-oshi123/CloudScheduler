@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CloudScheduler", "CloudScheduler.csproj", "{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {064339F3-3537-45BA-A97D-E5F72738EFAE}
+	EndGlobalSection
+EndGlobal

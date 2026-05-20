@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|c:\\users\\ushan\\onedrive\\desktop\\apiit foundation\\l5\\semester_2\\assignments\\dds\\cb014599\\cloudscheduler\\services\\priorityscheduler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|solutionrelative:services\\priorityscheduler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|c:\\users\\ushan\\onedrive\\desktop\\apiit foundation\\l5\\semester_2\\assignments\\dds\\cb014599\\cloudscheduler\\cloudscheduler.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|solutionrelative:cloudscheduler.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|c:\\users\\ushan\\onedrive\\desktop\\apiit foundation\\l5\\semester_2\\assignments\\dds\\cb014599\\cloudscheduler\\models\\computerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|solutionrelative:models\\computerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|c:\\users\\ushan\\onedrive\\desktop\\apiit foundation\\l5\\semester_2\\assignments\\dds\\cb014599\\cloudscheduler\\helpers\\inputvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|solutionrelative:helpers\\inputvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|c:\\users\\ushan\\onedrive\\desktop\\apiit foundation\\l5\\semester_2\\assignments\\dds\\cb014599\\cloudscheduler\\ui\\menuhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|solutionrelative:ui\\menuhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|c:\\users\\ushan\\onedrive\\desktop\\apiit foundation\\l5\\semester_2\\assignments\\dds\\cb014599\\cloudscheduler\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|c:\\users\\ushan\\onedrive\\desktop\\apiit foundation\\l5\\semester_2\\assignments\\dds\\cb014599\\cloudscheduler\\services\\simulationclock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1E5CA9D-C2F7-4CC7-B555-28F7248F499B}|CloudScheduler.csproj|solutionrelative:services\\simulationclock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 205,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InputValidator.cs",
+              "DocumentMoniker": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\Helpers\\InputValidator.cs",
+              "RelativeDocumentMoniker": "Helpers\\InputValidator.cs",
+              "ToolTip": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\Helpers\\InputValidator.cs",
+              "RelativeToolTip": "Helpers\\InputValidator.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T03:27:54.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MenuHandler.cs",
+              "DocumentMoniker": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\UI\\MenuHandler.cs",
+              "RelativeDocumentMoniker": "UI\\MenuHandler.cs",
+              "ToolTip": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\UI\\MenuHandler.cs",
+              "RelativeToolTip": "UI\\MenuHandler.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAowHYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T03:26:56.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SimulationClock.cs",
+              "DocumentMoniker": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\Services\\SimulationClock.cs",
+              "RelativeDocumentMoniker": "Services\\SimulationClock.cs",
+              "ToolTip": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\Services\\SimulationClock.cs",
+              "RelativeToolTip": "Services\\SimulationClock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T03:25:58.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PriorityScheduler.cs",
+              "DocumentMoniker": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\Services\\PriorityScheduler.cs",
+              "RelativeDocumentMoniker": "Services\\PriorityScheduler.cs",
+              "ToolTip": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\Services\\PriorityScheduler.cs",
+              "RelativeToolTip": "Services\\PriorityScheduler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T03:25:40.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CloudScheduler",
+              "DocumentMoniker": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\CloudScheduler.csproj",
+              "RelativeDocumentMoniker": "CloudScheduler.csproj",
+              "ToolTip": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\CloudScheduler.csproj",
+              "RelativeToolTip": "CloudScheduler.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-18T03:25:14.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ComputeRequest.cs",
+              "DocumentMoniker": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\Models\\ComputeRequest.cs",
+              "RelativeDocumentMoniker": "Models\\ComputeRequest.cs",
+              "ToolTip": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\Models\\ComputeRequest.cs",
+              "RelativeToolTip": "Models\\ComputeRequest.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T03:25:01.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ushan\\OneDrive\\Desktop\\Apiit Foundation\\L5\\Semester_2\\Assignments\\DDS\\CB014599\\CloudScheduler\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T03:20:21.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
